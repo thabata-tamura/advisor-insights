@@ -1,5 +1,8 @@
 # Advisor Insights — Motor de Suitability com IA
 
+https://github.com/user-attachments/assets/ca51d469-7568-4386-b1e3-67c4905b33f9
+
+
 Aplicação web educacional que roda inteiramente no navegador, demonstrando como IA pode auxiliar assessores de investimento na identificação de perfis de clientes e sugestão de categorias de investimento adequadas. Utiliza JavaScript puro (ES Modules), TensorFlow.js e arquitetura MVC com comunicação por eventos.
 
 ## Visão Geral
